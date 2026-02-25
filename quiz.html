@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico das Axilas | Solução Definitiva</title>
+    
+    <!-- Fontes incríveis -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #0a0a0a;
+            min-height: 100vh;
+            color: white;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* Fundo animado */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+        .gradient-orb {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, rgba(236, 72, 153, 0.15) 50%, transparent 70%);
+            border-radius: 50%;
+            top: -200px;
+            right: -200px;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        .gradient-orb-2 {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(168, 85, 247, 0.1) 50%, transparent 70%);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -150px;
+            animation: float 15s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(30px, 30px) scale(1.1); }
+        }
+        
+        .wrapper {
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 48px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        
+        /* Tela de entrada - Nome */
+        .name-screen {
+            padding: 60px 48px;
+            text-align: center;
+        }
+        
+        .name-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .name-subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 40px;
+        }
+        
+        .name-input {
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto 30px;
+            position: relative;
+        }
+        
+        .name-input input {
+            width: 100%;
+            padding: 20px 25px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-size: 18px;
+            color: white;
+            font-family: 'Outfit', sans-serif;
+            transition: all 0.3s;
+        }
+        
+        .name-input input:focus {
+            outline: none;
+            border-color: #8B5CF6;
+            background: rgba(139, 92, 246, 0.1);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+        }
+        
+        .name-input input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .name-input i {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .btn-start {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 18px 50px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-start::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-start:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 30px 50px rgba(139, 92, 246, 0.5);
+        }
+        
+        .btn-start:hover::before {
+            left: 100%;
+        }
+        
+        /* Quiz */
+        .quiz-header {
+            padding: 40px 48px 24px 48px;
+            background: rgba(0, 0, 0, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .progress-container {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+        
+        .progress-bar {
+            flex: 1;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #8B5CF6, #EC4899, #8B5CF6);
+            background-size: 200% 100%;
+            width: 0%;
+            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: 0% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        .step-indicator {
+            display: flex;
+            gap: 8px;
+        }
+        
+        .step-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .step-dot.active {
+            background: #8B5CF6;
+            transform: scale(1.2);
+            box-shadow: 0 0 15px #8B5CF6;
+        }
+        
+        .step-dot.completed {
+            background: #EC4899;
+        }
+        
+        .question-counter {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        
+        .question-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+        
+        .question-subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.6);
+            font-weight: 300;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .quiz-content {
+            padding: 32px 48px 48px 48px;
+        }
+        
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 16px;
+        }
+        
+        .option-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 28px;
+            padding: 28px 24px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .option-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(139, 92, 246, 0.5);
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        
+        .option-card.selected {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(236, 72, 153, 0.2));
+            border-color: #8B5CF6;
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+        }
+        
+        .option-icon-wrapper {
+            width: 48px;
+            height: 48px;
+            background: rgba(139, 92, 246, 0.1);
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #8B5CF6;
+            transition: all 0.3s;
+        }
+        
+        .option-card.selected .option-icon-wrapper {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+        }
+        
+        .option-text {
+            flex: 1;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+            line-height: 1.4;
+        }
+        
+        .selected-check {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .option-card.selected .selected-check {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        /* Loading */
+        .loading-screen {
+            padding: 120px 48px;
+            text-align: center;
+        }
+        
+        .loading-spinner {
+            position: relative;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 32px;
+        }
+        
+        .spinner-ring {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 4px solid transparent;
+            border-top-color: #8B5CF6;
+            border-right-color: #EC4899;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        .spinner-ring:nth-child(2) {
+            width: 60px;
+            height: 60px;
+            top: 10px;
+            left: 10px;
+            border-top-color: #EC4899;
+            border-right-color: #8B5CF6;
+            animation-direction: reverse;
+            animation-duration: 1.5s;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* VSL Page */
+        .vsl-screen {
+            padding: 40px;
+        }
+        
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16/9;
+            background: #000;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            border: 2px solid rgba(139, 92, 246, 0.3);
+            box-shadow: 0 30px 60px rgba(139, 92, 246, 0.2);
+        }
+        
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Seção de depoimentos */
+        .testimonials-section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            padding: 24px;
+            transition: all 0.3s;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            border-color: #8B5CF6;
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+        }
+        
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+            color: white;
+        }
+        
+        .testimonial-info h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 4px;
+        }
+        
+        .testimonial-info p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+        
+        .testimonial-stars {
+            color: #FFD700;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-text {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        
+        .testimonial-date {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+        
+        /* Formulário de depoimento */
+        .testimonial-form {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 30px;
+            padding: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .form-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-size: 16px;
+            color: white;
+            font-family: 'Outfit', sans-serif;
+        }
+        
+        .form-group textarea {
+            border-radius: 30px;
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #8B5CF6;
+            background: rgba(139, 92, 246, 0.1);
+        }
+        
+        .btn-submit {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 30px rgba(139, 92, 246, 0.3);
+        }
+        
+        /* Seção de oferta */
+        .offer-section {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(236, 72, 153, 0.1));
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 40px;
+            padding: 50px;
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .offer-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8B5CF6, #EC4899);
+        }
+        
+        .offer-badge {
+            display: inline-block;
+            background: rgba(139, 92, 246, 0.2);
+            border: 1px solid #8B5CF6;
+            color: #8B5CF6;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+        
+        .offer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .offer-price {
+            font-size: 64px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        
+        .offer-price small {
+            font-size: 24px;
+            font-weight: 400;
+            opacity: 0.7;
+        }
+        
+        .offer-original {
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.3);
+            text-decoration: line-through;
+            margin-bottom: 20px;
+        }
+        
+        .offer-features {
+            list-style: none;
+            margin: 30px 0;
+            text-align: left;
+            max-width: 400px;
+            margin: 30px auto;
+        }
+        
+        .offer-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .offer-features li i {
+            color: #8B5CF6;
+            font-size: 20px;
+        }
+        
+        .offer-guarantee {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .offer-guarantee i {
+            font-size: 40px;
+            color: #8B5CF6;
+        }
+        
+        .btn-checkout {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 25px 50px;
+            font-size: 24px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            max-width: 500px;
+            margin: 20px auto;
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-checkout::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-checkout:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 30px 50px rgba(139, 92, 246, 0.5);
+        }
+        
+        .btn-checkout:hover::before {
+            left: 100%;
+        }
+        
+        .limited-stock {
+            display: inline-block;
+            background: rgba(236, 72, 153, 0.2);
+            border: 1px solid #EC4899;
+            color: #EC4899;
+            padding: 10px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        
+        .limited-stock i {
+            margin-right: 8px;
+        }
+        
+        /* CTA Final */
+        .final-cta {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 40px;
+        }
+        
+        .final-cta h3 {
+            font-size: 28px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .final-cta p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 30px;
+        }
+        
+        .btn-final {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 20px 40px;
+            font-size: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+        }
+        
+        .btn-final:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 30px 50px rgba(139, 92, 246, 0.5);
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .name-title {
+                font-size: 36px;
+            }
+            
+            .quiz-header {
+                padding: 32px 24px 20px 24px;
+            }
+            
+            .quiz-content {
+                padding: 24px 24px 32px 24px;
+            }
+            
+            .question-title {
+                font-size: 32px;
+            }
+            
+            .options-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .vsl-screen {
+                padding: 20px;
+            }
+            
+            .offer-section {
+                padding: 30px 20px;
+            }
+            
+            .offer-title {
+                font-size: 32px;
+            }
+            
+            .offer-price {
+                font-size: 48px;
+            }
+            
+            .btn-checkout {
+                font-size: 20px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb-2"></div>
+    </div>
+    
+    <div class="wrapper">
+        <!-- TELA 1: NOME -->
+        <div id="name-screen" class="glass-card name-screen">
+            <h1 class="name-title">Qual é o seu nome?</h1>
+            <p class="name-subtitle">Precisamos saber para personalizar seu diagnóstico</p>
+            
+            <div class="name-input">
+                <input type="text" id="user-name" placeholder="Digite seu nome" autocomplete="off">
+                <i class="fas fa-user"></i>
+            </div>
+            
+            <button class="btn-start" onclick="startQuiz()">
+                COMEÇAR DIAGNÓSTICO
+                <i class="fas fa-arrow-right" style="margin-left: 10px;"></i>
+            </button>
+        </div>
+        
+        <!-- TELA 2: QUIZ -->
+        <div id="quiz-screen" class="glass-card hidden">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress"></div>
+                    </div>
+                    <div class="step-indicator" id="stepIndicator"></div>
+                </div>
+                <div class="question-counter" id="counter">PERGUNTA 01 — 04</div>
+                <div class="question-title" id="question"></div>
+                <div class="question-subtitle">
+                    <i class="fas fa-circle" style="font-size: 6px;"></i>
+                    <span>Toque na opção para continuar</span>
+                </div>
+            </div>
+            
+            <div class="quiz-content">
+                <div class="options-grid" id="options"></div>
+            </div>
+        </div>
+        
+        <!-- TELA 3: VSL + CHECKOUT -->
+        <div id="vsl-screen" class="glass-card hidden">
+            <div class="vsl-screen">
+                <!-- VSL (vídeo) -->
+                <div class="video-container">
+                    <video controls playsinline>
+                        <source src="Inshot_20260225_143129924.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+                
+                <!-- Depoimentos -->
+                <div class="testimonials-section">
+                    <h2 class="section-title">Quem já testou, aprovou</h2>
+                    <p class="section-subtitle">Veja o que estão falando sobre o método</p>
+                    
+                    <div class="testimonials-grid" id="testimonials-list">
+                        <!-- Depoimentos serão inseridos aqui via JavaScript -->
+                    </div>
+                    
+                    <!-- Formulário para deixar depoimento -->
+                    <div class="testimonial-form">
+                        <h3 class="form-title">Deixe seu depoimento</h3>
+                        <div class="form-group">
+                            <input type="text" id="testimonial-name" placeholder="Seu nome" value="" readonly>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="testimonial-message" placeholder="Conte sua experiência..."></textarea>
+                        </div>
+                        <button class="btn-submit" onclick="addTestimonial()">
+                            <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>
+                            ENVIAR DEPOIMENTO
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Oferta com PAV (Percepção de Alto Valor) -->
+                <div class="offer-section">
+                    <div class="offer-badge">
+                        <i class="fas fa-crown"></i> EDIÇÃO LIMITADA
+                    </div>
+                    
+                    <h2 class="offer-title">O Método Definitivo<br>para Axilas Secas</h2>
+                    
+                    <div class="offer-original">De <span>5.997 MT</span></div>
+                    <div class="offer-price">297 MT <small>à vista</small></div>
+                    
+                    <ul class="offer-features">
+                        <li><i class="fas fa-check-circle"></i> Protocolo completo passo a passo</li>
+                        <li><i class="fas fa-check-circle"></i> Acompanhamento por 30 dias</li>
+                        <li><i class="fas fa-check-circle"></i> Garantia incondicional</li>
+                        <li><i class="fas fa-check-circle"></i> Acesso vitalício</li>
+                        <li><i class="fas fa-check-circle"></i> Suporte personalizado</li>
+                    </ul>
+                    
+                    <div class="offer-guarantee">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Garantia de 30 dias ou seu dinheiro de volta</span>
+                    </div>
+                    
+                    <button class="btn-checkout" onclick="goToCheckout()">
+                        QUERO GARANTIR O MEU
+                        <i class="fas fa-lock" style="margin-left: 10px;"></i>
+                    </button>
+                    
+                    <div class="limited-stock">
+                        <i class="fas fa-hourglass-half"></i>
+                        ÚLTIMAS 7 VAGAS COM ESSE PREÇO
+                    </div>
+                </div>
+                
+                <!-- CTA Final -->
+                <div class="final-cta">
+                    <h3 id="final-question">Ana, está pronta para resolver isso de vez?</h3>
+                    <p>Não deixe para depois. Essa pode ser a última vez que você se preocupa com isso.</p>
+                    <button class="btn-final" onclick="goToCheckout()">
+                        SIM, QUERO MINHA VAGA AGORA
+                        <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dados
+        let userName = '';
+        let currentQuestion = 0;
+        let answers = [];
+        
+        const questions = [
+            {
+                question: "{nome}, há quanto tempo você sofre com isso?",
+                subtitle: "Isso ajuda a entender a evolução do caso",
+                options: [
+                    { text: "Alguns meses", icon: "fa-regular fa-calendar" },
+                    { text: "Mais de 1 ano", icon: "fa-regular fa-calendar-check" },
+                    { text: "Desde a adolescência", icon: "fa-solid fa-child" },
+                    { text: "Desde criança", icon: "fa-solid fa-baby" },
+                    { text: "Não sei, sempre foi assim", icon: "fa-regular fa-face-meh" }
+                ]
+            },
+            {
+                question: "{nome}, o que você já tentou?",
+                subtitle: "Conte o que já experimentou até hoje",
+                options: [
+                    { text: "Só desodorante comum", icon: "fa-solid fa-spray-can" },
+                    { text: "Já testei várias marcas", icon: "fa-solid fa-store" },
+                    { text: "Já comprei os 'clínicos' caros", icon: "fa-solid fa-crown" },
+                    { text: "Já tentei receita caseira", icon: "fa-solid fa-kitchen-set" },
+                    { text: "Já pensei em botox", icon: "fa-solid fa-syringe" }
+                ]
+            },
+            {
+                question: "{nome}, o que mais te incomoda?",
+                subtitle: "Qual é a sua maior dor com isso",
+                options: [
+                    { text: "O cheiro que volta", icon: "fa-solid fa-wind" },
+                    { text: "Manchas nas roupas", icon: "fa-solid fa-shirt" },
+                    { text: "Roupa molhada/grudada", icon: "fa-solid fa-droplet" },
+                    { text: "Constrangimento social", icon: "fa-solid fa-users-slash" },
+                    { text: "Tudo isso junto", icon: "fa-solid fa-circle-exclamation" }
+                ]
+            },
+            {
+                question: "{nome}, o que você pensa de soluções milagrosas?",
+                subtitle: "Sua última resposta",
+                options: [
+                    { text: "Já caí nessa e não funcionou", icon: "fa-solid fa-face-frown" },
+                    { text: "Será que dessa vez é diferente?", icon: "fa-regular fa-face-thinking" },
+                    { text: "Deve ser caro", icon: "fa-solid fa-sack-dollar" },
+                    { text: "Deve ser mentira", icon: "fa-solid fa-face-meh" },
+                    { text: "Queria que funcionasse", icon: "fa-regular fa-star" }
+                ]
+            }
+        ];
+        
+        // Depoimentos falsos iniciais
+        const fakeTestimonials = [
+            {
+                name: "Carla M.",
+                avatar: "CM",
+                stars: 5,
+                text: "Gente, eu já tinha tentado TUDO. Esse método mudou minha vida. Hoje uso blusa branca sem medo!",
+                date: "Há 2 dias",
+                verified: true
+            },
+            {
+                name: "João P.",
+                avatar: "JP",
+                stars: 5,
+                text: "Sofria desde adolescente. Na primeira semana já vi diferença. Recomendo demais!",
+                date: "Há 5 dias",
+                verified: true
+            },
+            {
+                name: "Fernanda S.",
+                avatar: "FS",
+                stars: 5,
+                text: "O melhor investimento que fiz. Acabou com o odor e as manchas nas roupas.",
+                date: "Há 1 semana",
+                verified: true
+            },
+            {
+                name: "Roberto C.",
+                avatar: "RC",
+                stars: 5,
+                text: "Desconfiei no começo, mas funcionou mesmo. Já indiquei pra 3 amigos.",
+                date: "Há 3 dias",
+                verified: true
+            }
+        ];
+        
+        // Elementos DOM
+        const nameScreen = document.getElementById('name-screen');
+        const quizScreen = document.getElementById('quiz-screen');
+        const vslScreen = document.getElementById('vsl-screen');
+        const questionEl = document.getElementById('question');
+        const subtitleEl = document.querySelector('#quiz-screen .question-subtitle span');
+        const optionsEl = document.getElementById('options');
+        const counterEl = document.getElementById('counter');
+        const progressEl = document.getElementById('progress');
+        const stepIndicator = document.getElementById('stepIndicator');
+        
+        // Inicializar
+        function startQuiz() {
+            const nameInput = document.getElementById('user-name');
+            if (!nameInput.value.trim()) {
+                alert('Por favor, digite seu nome');
+                return;
+            }
+            
+            userName = nameInput.value.trim();
+            
+            // Esconder tela de nome e mostrar quiz
+            nameScreen.classList.add('hidden');
+            quizScreen.classList.remove('hidden');
+            
+            // Inicializar quiz
+            createStepIndicators();
+            showQuestion(0);
+        }
+        
+        function createStepIndicators() {
+            stepIndicator.innerHTML = '';
+            for (let i = 0; i < questions.length; i++) {
+                const dot = document.createElement('div');
+                dot.className = `step-dot ${i === 0 ? 'active' : ''}`;
+                stepIndicator.appendChild(dot);
+            }
+        }
+        
+        function updateStepIndicators() {
+            const dots = document.querySelectorAll('.step-dot');
+            dots.forEach((dot, index) => {
+                dot.className = 'step-dot';
+                if (index < currentQuestion) {
+                    dot.classList.add('completed');
+                } else if (index === currentQuestion) {
+                    dot.classList.add('active');
+                }
+            });
+        }
+        
+        function showQuestion(index) {
+            const q = questions[index];
+            
+            // Substituir {nome} pelo nome do usuário
+            let questionText = q.question.replace('{nome}', userName);
+            questionEl.textContent = questionText;
+            
+            subtitleEl.textContent = q.subtitle;
+            counterEl.textContent = `PERGUNTA ${String(index + 1).padStart(2, '0')} — ${String(questions.length).padStart(2, '0')}`;
+            
+            // Atualizar progresso
+            const progress = ((index + 1) / questions.length) * 100;
+            progressEl.style.width = `${progress}%`;
+            
+            updateStepIndicators();
+            
+            // Mostrar opções
+            optionsEl.innerHTML = '';
+            q.options.forEach((option, i) => {
+                const optionCard = document.createElement('div');
+                optionCard.className = `option-card ${answers[index] === i ? 'selected' : ''}`;
+                optionCard.onclick = () => selectOption(index, i);
+                
+                optionCard.innerHTML = `
+                    <div class="option-icon-wrapper">
+                        <i class="fas ${option.icon}"></i>
+                    </div>
+                    <span class="option-text">${option.text}</span>
+                    <div class="selected-check">
+                        <i class="fas fa-check"></i>
+                    </div>
+                `;
+                
+                optionsEl.appendChild(optionCard);
+            });
+        }
+        
+        function selectOption(questionIndex, optionIndex) {
+            // Salvar resposta
+            answers[questionIndex] = optionIndex;
+            
+            // Atualizar visual
+            const optionCards = document.querySelectorAll('.option-card');
+            optionCards.forEach((card, i) => {
+                if (i === optionIndex) {
+                    card.classList.add('selected');
+                    
+                    // Animação de clique
+                    card.style.transform = 'scale(0.98)';
+                    setTimeout(() => {
+                        card.style.transform = '';
+                    }, 100);
+                } else {
+                    card.classList.remove('selected');
+                }
+            });
+            
+            // Avançar automaticamente
+            setTimeout(() => {
+                if (questionIndex < questions.length - 1) {
+                    currentQuestion++;
+                    showQuestion(currentQuestion);
+                } else {
+                    // Fim do quiz - mostrar VSL
+                    showVSL();
+                }
+            }, 400);
+        }
+        
+        function showVSL() {
+            quizScreen.classList.add('hidden');
+            vslScreen.classList.remove('hidden');
+            
+            // Preencher nome no campo de depoimento
+            document.getElementById('testimonial-name').value = userName;
+            
+            // Preencher pergunta final com o nome
+            document.getElementById('final-question').textContent = `${userName}, está pronto para resolver isso de vez?`;
+            
+            // Carregar depoimentos
+            loadTestimonials();
+        }
+        
+        function loadTestimonials() {
+            const container = document.getElementById('testimonials-list');
+            container.innerHTML = '';
+            
+            // Misturar depoimentos falsos com os reais (se houver)
+            const allTestimonials = [...fakeTestimonials];
+            
+            allTestimonials.forEach(t => {
+                const card = document.createElement('div');
+                card.className = 'testimonial-card';
+                
+                card.innerHTML = `
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">${t.avatar || t.name.charAt(0)}</div>
+                        <div class="testimonial-info">
+                            <h4>${t.name}</h4>
+                            <p>${t.verified ? 'Cliente Real' : 'Cliente'}</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">
+                        ${'<i class="fas fa-star"></i>'.repeat(t.stars)}
+                    </div>
+                    <div class="testimonial-text">"${t.text}"</div>
+                    <div class="testimonial-date">${t.date}</div>
+                `;
+                
+                container.appendChild(card);
+            });
+        }
+        
+        function addTestimonial() {
+            const name = document.getElementById('testimonial-name').value;
+            const message = document.getElementById('testimonial-message').value;
+            
+            if (!message.trim()) {
+                alert('Por favor, escreva seu depoimento');
+                return;
+            }
+            
+            // Criar novo depoimento
+            const newTestimonial = {
+                name: name,
+                avatar: name.charAt(0),
+                stars: 5,
+                text: message,
+                date: 'Agora mesmo',
+                verified: true
+            };
+            
+            // Adicionar à lista
+            fakeTestimonials.unshift(newTestimonial);
+            
+            // Recarregar
+            loadTestimonials();
+            
+            // Limpar campo
+            document.getElementById('testimonial-message').value = '';
+            
+            // Feedback
+            alert('Obrigado por compartilhar sua experiência!');
+        }
+        
+        function goToCheckout() {
+            // Link direto para o checkout
+            window.location.href = 'https://checkout.escalepay.com/1732615';
+        }
+        
+        // Prevenir enter no input de nome
+        document.getElementById('user-name').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                startQuiz();
+            }
+        });
+    </script>
+</body>
+</html>
